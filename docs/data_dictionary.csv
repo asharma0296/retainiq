@@ -1,0 +1,16 @@
+variable,data_type,description,model_role
+customer_id,Identifier,Unique synthetic customer account ID,Identifier - Exclude
+industry,Categorical,Customer industry classification,Candidate Feature
+company_size,Categorical,"SMB, Mid-Market, or Enterprise",Candidate Feature
+region,Categorical,Customer geographic region,Candidate Feature
+subscription_plan,Categorical,Current SaaS subscription tier,Candidate Feature
+tenure_months,Integer,Customer relationship duration in months,Candidate Feature
+annual_contract_value,Numerical,Annualized subscription contract value in USD,Candidate Feature
+contract_type,Categorical,"Monthly, Annual, or Multi-Year contract",Candidate Feature
+product_usage_score,Numerical,Product adoption score from 0 to 100,Candidate Feature
+support_tickets,Integer,Number of customer support tickets,Candidate Feature
+customer_health_score,Numerical,Composite customer health score from 0 to 100,Candidate Feature
+satisfaction_score,Numerical,Customer satisfaction score from 1 to 10,Candidate Feature
+payment_delays,Integer,Number of customer payment delays,Candidate Feature
+days_until_renewal,Integer,Days remaining until contractual renewal,Candidate Feature
+churned,Binary Target,Simulated churn within the next 12 months,Target

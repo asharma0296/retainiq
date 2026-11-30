@@ -1,0 +1,36 @@
+category,validation_check,status,details
+Schema,Customer record count,PASS,"5,000 customer records"
+Schema,Variable count,PASS,15 variables
+Schema,Expected column names,PASS,Required customer schema
+Completeness,Missing values,PASS,0 missing values
+Uniqueness,Duplicate records,PASS,0 duplicate records
+Uniqueness,Duplicate customer IDs,PASS,0 duplicate IDs
+Uniqueness,Customer ID format,PASS,Expected format: CUST-XXXXX
+Data Types,Numerical column types,PASS,9 numerical variables
+Completeness,Non-finite numerical values,PASS,0 non-finite values
+Numerical Validity,product_usage_score range,PASS,0 invalid observations
+Numerical Validity,customer_health_score range,PASS,0 invalid observations
+Numerical Validity,satisfaction_score range,PASS,0 invalid observations
+Numerical Validity,support_tickets range,PASS,0 invalid observations
+Numerical Validity,payment_delays range,PASS,0 invalid observations
+Numerical Validity,tenure_months range,PASS,0 invalid observations
+Numerical Validity,days_until_renewal range,PASS,0 invalid observations
+Numerical Validity,Positive annual contract values,PASS,All ACV values must exceed zero
+Data Types,tenure_months integer values,PASS,Whole-number observations required
+Data Types,support_tickets integer values,PASS,Whole-number observations required
+Data Types,payment_delays integer values,PASS,Whole-number observations required
+Data Types,days_until_renewal integer values,PASS,Whole-number observations required
+Data Types,churned integer values,PASS,Whole-number observations required
+Categorical Validity,company_size categories,PASS,0 invalid categories
+Categorical Validity,subscription_plan categories,PASS,0 invalid categories
+Categorical Validity,contract_type categories,PASS,0 invalid categories
+Categorical Validity,industry non-empty labels,PASS,8 unique categories
+Categorical Validity,region non-empty labels,PASS,5 unique categories
+Business Logic,Monthly renewal window,PASS,0 invalid renewal windows
+Business Logic,Annual renewal window,PASS,0 invalid renewal windows
+Business Logic,Multi-Year renewal window,PASS,0 invalid renewal windows
+Business Logic,Churn within prediction horizon,PASS,0 ineligible churn outcomes
+Target Integrity,Binary churn labels,PASS,Both binary classes must be present
+Target Integrity,Churn rate calibration,PASS,Observed churn: 14.34%
+Financial Integrity,ARR reconciliation,PASS,Difference: $0.00
+Leakage Prevention,Outcome-derived columns excluded,PASS,0 prohibited columns found
